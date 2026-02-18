@@ -1,0 +1,3 @@
+# Keep cache/ tracked but ignore contents
+*
+!.gitkeep
